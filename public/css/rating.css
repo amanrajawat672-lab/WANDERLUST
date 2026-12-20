@@ -1,0 +1,43 @@
+.starability-result {
+	position: relative;
+	display: inline-block;
+	margin: 0 0 0.5rem;
+	color: #c8c8c8;
+	font-size: 1.5rem;
+	letter-spacing: 0.15rem;
+	line-height: 1;
+}
+
+.starability-result::before {
+	content: "★★★★★";
+}
+
+.starability-result::after {
+	position: absolute;
+	top: 0;
+	left: 0;
+	overflow: hidden;
+	color: #f5b301;
+	white-space: nowrap;
+	content: "★★★★★";
+}
+
+.starability-result[data-rating="1"]::after {
+	width: 20%;
+}
+
+.starability-result[data-rating="2"]::after {
+	width: 40%;
+}
+
+.starability-result[data-rating="3"]::after {
+	width: 60%;
+}
+
+.starability-result[data-rating="4"]::after {
+	width: 80%;
+}
+
+.starability-result[data-rating="5"]::after {
+	width: 100%;
+}

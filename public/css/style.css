@@ -1,0 +1,240 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family:"Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #222222 !important;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+    color: #fe424d;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+    vertical-align: middle;
+}
+
+.f-info-socials i {
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+footer {
+    width: 100%;
+    margin-top: auto;
+}
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.container {
+    max-width: 100% !important;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.row {
+    width: 100%;
+}
+.underline {
+    text-decoration: underline;
+    font-weight: bold;
+}
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+    
+}
+
+.card-img-top {
+    border-radius: 1rem !important;
+width: 100%!important;
+    height: 22rem;
+    object-fit: cover !important;
+}
+
+.card-body {
+    padding: 0.75rem 0 0 0 !important;
+}
+.caed-text{
+    font-weight: 400!important;
+}
+.listing-link {
+    text-decoration: none;
+}
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+
+.listing-form {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.listing-form .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
+    width: 100%;
+}
+
+.listing-form .form-row .invalid-feedback,
+.listing-form .form-row .valid-feedback {
+    flex-basis: 100%;
+    margin-left: 150px;
+}
+
+.listing-form .compact-row {
+    margin-bottom: 0;
+}
+
+.listing-form .field-pair {
+    display: flex;
+    gap: 1.2rem;
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.listing-form .inline-field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.2rem;
+    flex: 1;
+    min-width: 0;
+}
+
+.listing-form .inline-field .invalid-feedback,
+.listing-form .inline-field .valid-feedback {
+    flex-basis: 100%;
+    margin-left: 150px;
+}
+
+.listing-form .form-label {
+    width: 140px;
+    min-width: 140px;
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #222;
+    line-height: 1.2;
+}
+
+.listing-form .inline-field .form-control,
+.listing-form .form-control,
+.listing-form .form-textarea {
+    flex: 1;
+    min-width: 0;
+    min-height: 3.1rem;
+    border: 1px solid #bfbfbf;
+    border-radius: 0.5rem;
+    background: #f4f4f4;
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+    color: #222;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.listing-form .form-textarea {
+    min-height: 6rem;
+    resize: vertical;
+}
+
+.add-btn{
+    background-color: #fe424d!important;
+    border: none !important;
+    
+}
+.edit-btn{
+    background-color: #fe424d!important;
+    border: none !important;
+}
+.show-image{
+    width: 100%;
+    height: 30rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+.btns{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.rating-stars {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.rating-stars legend {
+    font-size: 1rem;
+    margin-bottom: 0.35rem;
+}
+
+.rating-stars label {
+    color: #b8b8b8;
+    cursor: pointer;
+    font-size: 2rem;
+    line-height: 1;
+    margin-right: 0.15rem;
+    transition: color 0.15s ease;
+}
+
+.rating-stars label:hover,
+.rating-stars:has(label:nth-of-type(2):hover) label:nth-of-type(-n + 2),
+.rating-stars:has(label:nth-of-type(3):hover) label:nth-of-type(-n + 3),
+.rating-stars:has(label:nth-of-type(4):hover) label:nth-of-type(-n + 4),
+.rating-stars:has(label:nth-of-type(5):hover) label:nth-of-type(-n + 5),
+.rating-stars:has(#rating-1:checked) label:nth-of-type(-n + 1),
+.rating-stars:has(#rating-2:checked) label:nth-of-type(-n + 2),
+.rating-stars:has(#rating-3:checked) label:nth-of-type(-n + 3),
+.rating-stars:has(#rating-4:checked) label:nth-of-type(-n + 4),
+.rating-stars:has(#rating-5:checked) label:nth-of-type(-n + 5) {
+    color: #f5b301;
+}
+
+.rating-stars input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
